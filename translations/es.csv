@@ -1,0 +1,353 @@
+Home,Inicio
+Grupo Perla Home,Inicio Grupo Perla
+User account,Inicio de sesión
+Home ↗,Inicio ↗
+Inventory,Inventario
+Sales,Venta
+Sales,Ventas
+Purchases,Compra
+Purchases,Compras
+Accounts,Cuentas
+Reports,Reporte
+Reports,Reportes
+More,Más
+Settings,Configuración
+Language,Idioma
+Invoicing,Facturación
+Accounting,Contabilidad
+Currencies,Divisas
+Contacts,Contactos
+Suppliers,Proveedores
+Products,Productos
+Quotations,Cotizaciones
+Warehouse,Almacén
+Grupo Perla Module,Módulo de Grupo Perla
+GRUPO PERLA · BUSINESS MANAGEMENT,GRUPO PERLA · GESTIÓN COMERCIAL
+Main navigation,Navegación principal
+Stock levels,Existencias
+Stock movements,Movimientos de inventario
+Purchases and sales,Compras y ventas
+Finance and assets,Finanzas y activos
+Fixed assets,Activos fijos
+Master data,Base de datos
+Customers,Clientes
+Users,Usuarios
+You do not have access to this module,Sin permiso para este módulo
+Modules and tools,Módulos y herramientas
+Close sidebar,Cerrar barra lateral
+Bottom navigation,Navegación inferior
+invoice,factura
+invoices,facturas
+Calculating…,Calculando…
+Unavailable,No disponible
+Invoice summary,Resumen de facturas
+Invoice status,Estado de las facturas
+All,Todas
+Receivable,Por cobrar
+Payable,Por pagar
+Paid,Pagadas
+Retry,Reintentar
+Series ,Serie 
+Expenses,Gastos
+Profit,Utilidad
+Profit,Utilidades
+Sales breakdown · ,Distribución de las ventas · 
+No date,Sin fecha
+Supplier,Proveedor
+Purchase invoice,Factura de compra
+Customer,Cliente
+Quotation,Cotización
+Invoice,Factura
+Manual exchange rate: 1 ,Tasa manual: 1 
+payment currency,moneda de pago
+Payment amount (,Importe del pago (
+Amount applied to the invoice: ,Se descontará de la factura: 
+Estimated remaining balance: ,Saldo restante estimado: 
+Receive payment with a manual rate,Cobro con tasa manual
+Make payment with a manual rate,Pago con tasa manual
+Payment type,Tipo de pago
+Payment currency,Moneda del pago
+Manual exchange rate,Tasa manual
+Additional manual exchange rate: 1 ,Tasa manual adicional: 1 
+Payment amount,Importe del pago
+Receiving account,Cuenta que recibe el dinero
+Paying account,Cuenta de la que sale el dinero
+Payment method,Forma de pago
+Payment date,Fecha del pago
+Reference / receipt,Referencia / comprobante
+Required for bank accounts.,Obligatoria para cuentas bancarias.
+Notes,Notas
+Review payment,Revisar pago
+Validating conversion and balance…,Validando conversión y saldo…
+Incomplete response,Respuesta incompleta
+Review ,Revisar 
+receipt,cobro
+payment,pago
+ and exchange rate, y tasa
+Confirm entry,Confirmar registro
+The balance changed; review it again,El saldo cambió; vuelve a revisar
+Missing identifier,Sin identificador
+Confirmation pending,Confirmación pendiente
+Payment and exchange rate recorded. Balance updated.,Pago y tasa registrados. Saldo actualizado.
+Review entry ,Revisa la entrada 
+ before repeating the payment., antes de repetir el pago.
+Review entry,Revisar entrada
+Open / edit,Abrir / editar
+Open invoice,Abrir factura
+Add payment,Añadir pago
+Preview / print,Vista previa / imprimir
+History,Historial
+Valid until ,Válida hasta 
+Due on ,Vence el 
+First select the company and ,Selecciona primero la empresa y 
+Product,Producto
+Quantity,Cantidad
+Unit price (,Precio unitario (
+Leave blank to use the ERPNext price.,"Si lo dejas vacío, se utiliza el precio de ERPNext."
+Checking availability by warehouse…,Consultando disponibilidad por almacén…
+Availability by warehouse,Disponibilidad por almacén
+ available, disponibles
+On hand: ,Existencia: 
+ · Reserved: , · Reservado: 
+Edit product,Editar producto
+Add product,Añadir producto
+Apply changes,Aplicar cambios
+Report charts,Gráficas de reportes
+Total Sales,Total de Ventas
+"Sales, expenses and profit","Ventas, gastos y utilidad"
+Loading dashboard figures…,Cargando las cifras del panel…
+Accounts receivable,Cuentas por cobrar
+Loading customer balances…,Cargando saldos por cliente…
+No outstanding balances.,No hay saldos pendientes.
+Unnamed,Sin nombre
+Outstanding balance · ,Saldo pendiente · 
+Refresh chart,Actualizar gráfica
+Back to the Simple layout,Volver al modelo Simple
+Numbering series,Serie de numeración
+Company,Empresa
+Items,Artículos
++ Add product,+ Añadir producto
+Edit items table,Editar tabla de artículos
+Warehouse and stock movement,Almacén y movimiento de inventario
+Notes and terms,Notas y condiciones
+Optional,Opcional
+Totals,Totales
+Receipts,Cobros
+Payments,Pagos
+Continue → Review,Continuar → Revisar
+Full ERPNext form,Modelo completo de ERPNext
+New ,Nueva 
+Due date not set,Vencimiento pendiente
+Select the company,Selecciona la empresa
+Select ,Seleccionar 
+Add the items for this document.,Añade los artículos de este documento.
+1 · Edit,1 · Editar
+Document,Documento
+2 · Review and confirm,2 · Revisar y confirmar
+Preview,Vista previa
+Subtotal,Subtotal
+Total,Total
+Create sales invoice,Crear factura de venta
+Document cancelled.,Documento anulado.
+Outstanding balance,Saldo pendiente
+Settled · No outstanding balance,Liquidada · Sin saldo pendiente
+Full payment,Pago completo
+Partial payment,Pago parcial
+View recorded payments,Ver pagos registrados
+Loading payments…,Consultando pagos…
+Full transaction: ,Movimiento completo: 
+Draft · Number not assigned,Borrador · Sin consecutivo asignado
+Not selected,Sin seleccionar
+Back to editing,Volver a editar
+Save draft,Guardar borrador
+Confirm document,Confirmar documento
+Customer email: ,Correo del cliente: 
+Checking automatic delivery…,Comprobando envío automático…
+Open print / PDF,Abrir impresión / PDF
+Editing ,Edición de 
+Edit,Editar
+Breakdown,Distribución
+No data to display.,Sin datos para representar.
+No positive values for this chart.,Sin valores positivos para esta gráfica.
+Pie chart: ,Gráfica de pastel: 
+Sales invoices and payment tracking.,Facturas de venta y seguimiento de cobros.
+Purchase invoices and supplier management.,Facturas de compra y gestión de proveedores.
+"Payment entries, receipts and payments.","Entradas de pago, cobros y pagos."
+View and record exchange rates.,Consulta y registro de tasas de cambio.
+Customers and their business details.,Clientes y sus datos comerciales.
+Suppliers and purchasing relationships.,Proveedores y relaciones de compra.
+Product catalogue and references.,Catálogo de productos y referencias.
+"Incoming, outgoing and stock movements.","Entradas, salidas y movimientos de mercancías."
+Quotations and sales tracking.,Propuestas comerciales y seguimiento de ventas.
+Stock levels and goods.,Existencias y mercancías.
+"Sales, expenses, profit and inventory.","Ventas, gastos, utilidad e inventario."
+View and analyse information.,Consulta y análisis de la información.
+Business indicators and results.,Indicadores y resultados del negocio.
+"Products, stock levels and movements.","Productos, existencias y movimientos."
+Business accounts and operations.,Cuentas y operaciones del negocio.
+"Customers, quotations and invoices.","Clientes, cotizaciones y facturas."
+Suppliers and purchasing documents.,Proveedores y documentos de compra.
+Management and tools for your business.,Gestión y herramientas de tu negocio.
+Unsupported invoice type.,Tipo de factura no compatible.
+The summary is unavailable with child-table filters.,El resumen no está disponible con filtros de tablas de detalle.
+The complete summary was not received.,No se recibió el resumen completo.
+The amount or its currency could not be validated.,No se pudo validar el importe o su moneda.
+The filter could not be applied. You can use the list filters.,No se pudo aplicar el filtro. Puedes utilizar los filtros de la lista.
+Totals could not be calculated with these filters. The list remains available.,No se pudieron calcular los totales con estos filtros. La lista sigue disponible.
+"Submitted invoices, excluding cancellations and returns · Based on date and contact filters · Pending: outstanding balance.","Facturas confirmadas, sin anuladas ni devoluciones · Según los filtros de fecha y contacto · Pendiente: saldo por liquidar."
+The company base currency could not be retrieved.,No se pudo consultar la moneda base de la empresa.
+"Enter the currency, manual rate and amount to see the conversion.","Indica la moneda, la tasa manual y el importe para ver la conversión."
+Required when the company base currency differs from both payment currencies.,Necesaria cuando la moneda base de la empresa es distinta de las dos monedas del pago.
+Must be a company account in the payment currency.,Debe ser una cuenta de la empresa en la moneda del pago.
+Enter a rate and amount greater than zero.,Introduce una tasa y un importe mayores que cero.
+The converted amount exceeds the outstanding balance.,El importe convertido supera el saldo pendiente.
+The result was not confirmed. Check the balance and payment entries before repeating.,No se confirmó el resultado. Revisa el saldo y las entradas de pago antes de repetir.
+The payment could not be prepared. Check the details. No payment entry was sent.,No se pudo preparar el pago. Revisa los datos indicados. No se ha enviado ningún registro de pago.
+No stock recorded in the warehouses you can access.,Sin existencias registradas en los almacenes que puedes consultar.
+"On-hand stock minus physical reservations, in the stock unit. Validated again on submission.","Existencia menos reserva física, en la unidad de inventario. Se vuelve a validar al confirmar."
+Your permissions did not allow a stock lookup. You can continue; ERPNext will validate the movement.,No se pudo consultar el inventario con tus permisos. Puedes continuar y ERPNext validará el movimiento.
+"Select a product, a quantity greater than zero and a valid price.","Selecciona un producto, una cantidad mayor que cero y un precio válido."
+The item could not be completed. Check the details and try again.,No se pudo completar el producto. Revisa los datos y vuelve a intentar.
+These figures do not form a comparable total for a pie chart.,Estas cifras no forman un total comparable para una gráfica de pastel.
+Expenses and profit for the summary period. Expenses + profit = sales.,Gastos y utilidad del período incluido en el resumen. Gastos + utilidad = ventas.
+The accounts receivable chart could not be loaded.,No se pudo cargar la gráfica de cuentas por cobrar.
+History will be available after saving.,El historial estará disponible después de guardar.
+Activity and changes recorded in ERPNext.,Actividad y cambios registrados en ERPNext.
+Open the full form to view document activity.,Abre los detalles completos para consultar la actividad del documento.
+Convert the submitted quotation into an invoice to record full or partial payments.,Convierte la cotización confirmada en factura para registrar cobros completos o parciales.
+"After submitting the invoice, you can record a full payment or several partial payments here.",Al confirmar la factura podrás registrar un pago completo o varios pagos parciales aquí mismo.
+No submitted payment entries are visible to your user. Credits may also come from advances or accounting adjustments.,No hay entradas de pago confirmadas visibles para tu usuario. Los abonos también pueden proceder de anticipos o ajustes contables.
+Up to 100 entries are shown. Each entry may cover several invoices.,Se muestran hasta 100 entradas. Cada entrada puede incluir varias facturas.
+Your permissions did not allow a history lookup. The outstanding balance is still the ERPNext accounting balance.,No se pudo consultar el historial con tus permisos. El saldo pendiente sigue siendo el saldo contable de ERPNext.
+Working view. The PDF uses the print format configured in ERPNext.,Vista de trabajo. El PDF utiliza el formato de impresión configurado en ERPNext.
+"Submitting records the invoice and, if selected, the stock movement.","Confirmar registra la factura y, si está marcado, el movimiento de inventario."
+Not specified. Add it before submitting for automatic delivery.,No indicado. Añádelo antes de confirmar para recibir el envío automático.
+"On submission, the PDF will be queued for the specified email.",Al confirmar se pondrá en cola el PDF para el correo indicado.
+Automatic delivery pending: install the update and configure an outgoing email account.,Envío automático pendiente: instalar la actualización y configurar una cuenta de correo saliente.
+These figures include negative or incomplete values; a table is shown to preserve their meaning.,Estos datos incluyen valores negativos o incompletos; se muestran en tabla para conservar su significado.
+"Your business, all in one place.","Tu negocio, en un solo lugar."
+"Inventory, invoices and accounts at your fingertips.","Inventario, facturas y cuentas al alcance de tu mano."
+What would you like to do?,¿Qué necesitas hacer?
+View summary ↗,Ver resumen ↗
+Tools,Herramientas
+Inventory Value,Valor del Inventario
+Accounts Receivable,Cuentas x Cobrar
+Inventory by Product,Inventario x Mercancias
+Your main shortcuts,Tus accesos principales
+Stock levels and goods movements.,Existencias y movimientos de mercancías.
+Purchase invoices and suppliers.,Facturas de compra y proveedores.
+"Receipts, payments and money movements.","Cobros, pagos y movimientos de dinero."
+Accounting entries and financial reports.,Registros contables e informes financieros.
+"Customers, suppliers and users.","Clientes, proveedores y usuarios."
+Tangible Fixed Assets.,Activos Fijos Tangibles (AFT).
+Quick links,Accesos rápidos
+Grupo Perla Home,Inicio de Grupo Perla
+Sales Invoice,Factura de Venta
+Sales Invoice,Factura de venta
+Posting Date,Fecha de Contabilización
+Payment Date,Fecha de pago
+Website:,Sitio Web:
+Email:,Correo electrónico:
+Contact:,Contacto:
+Price,Precio
+Amount,Importe
+Subtotal,Sub Total
+Description,Descripción
+Terms,Condiciones
+Address,Dirección
+Invoice number,Número de factura
+Due date,Vencimiento
+Invoice balance: ,Saldo de la factura: 
+Record money already received or paid. Enter the exchange rate manually for this payment.,Registra dinero ya recibido o pagado. La tasa se introduce manualmente para este pago.
+Payment: ,Pago: 
+Amount applied: ,Se descontará: 
+Remaining balance: ,Saldo restante: 
+Account: ,Cuenta: 
+Accounting exchange difference: ,Diferencia de cambio contable: 
+Confirming records a payment entry; it does not make a bank transfer.,Confirmar registra la entrada de pago; no realiza una transferencia bancaria.
+Options for ,Opciones de 
+Only sales or purchase invoices are supported,Solo se admiten facturas de venta o compra
+The invoice must be submitted and have an outstanding balance,La factura debe estar confirmada y tener saldo pendiente
+Select a company bank or cash account,Selecciona una cuenta bancaria o caja de la empresa
+The account must use the selected payment currency,La cuenta debe estar en la moneda seleccionada para el pago
+Enter the payment bank reference,Indica la referencia bancaria del pago
+Configure the company exchange difference account and cost centre,Configura la cuenta de diferencias de cambio y el centro de coste de la empresa
+This payment contains deductions or adjustments that require the full form,Este pago contiene retenciones o ajustes que requieren el formulario completo
+Configure the company exchange difference account and cost centre before recording this payment,Configura la cuenta de diferencias de cambio y el centro de coste de la empresa antes de registrar este pago
+The exchange difference account or cost centre is missing,Falta la cuenta de diferencias de cambio o el centro de coste
+The allocation changed during validation. Review the payment in the full form,La asignación cambió al validar. Revisa el pago en el formulario completo
+The exchange rate for the same currency must be 1,La tasa entre la misma moneda debe ser 1
+The party account currency requires the full form,La moneda de la cuenta del tercero requiere el formulario completo
+Select full or partial payment,Selecciona pago completo o parcial
+The converted amount must be greater than zero and not exceed the balance,El importe convertido debe ser mayor que cero y no superar el saldo
+Balance,Saldo
+Invoice accounting exchange rate,Tasa contable de la factura
+Base currency exchange rate,Tasa a moneda base
+Options · ,Opciones · 
+Payment Entry,Entrada de pago
+Currency Exchange,Cambio de Divisas
+"Business management · Inventory, invoicing and accounts","Gestión comercial · Inventario, facturación y cuentas"
+Item,Elemento
+Code,Código
+Billed To,Facturar a
+In Words,En palabras
+Account,Cuenta
+View summary,Ver resumen
+Paper Size,Tamaño del papel
+Perla Catalog Settings,Configuración del catálogo
+Perla Catalog Request,Solicitud del catálogo
+Perla Catalog Product,Producto del catálogo
+Perla Catalog Line,Línea del catálogo
+Public catalog enabled,Catálogo público habilitado
+Store name,Nombre de la tienda
+USD selling price list,Lista de precios de venta en USD
+Public contact and opening hours,Contacto y horario públicos
+Published products,Productos publicados
+Public name,Nombre público
+Public description,Descripción pública
+Customer name,Nombre del cliente
+Assigned to,Asignado a
+Requested products,Productos solicitados
+Unit price USD,Precio unitario USD
+Amount USD,Importe USD
+Draft invoice,Factura borrador
+New,Nueva
+In Review,En revisión
+Draft Created,Borrador creado
+Payload hash,Huella de la solicitud
+Tax ID,Identificación fiscal
+Awaiting Approval,Pendiente de aprobación
+Approved,Aprobada
+Quotation Cancelled,Cotización cancelada
+Approved by,Aprobada por
+Approved on,Fecha de aprobación
+Approval signature,Huella de aprobación
+Catalog request,Solicitud del catálogo
+Manual rate: company currency per USD,Tasa manual: moneda contable por USD
+Requested total USD,Total solicitado USD
+Warehouses to publish,Almacenes que se publican
+Selected warehouses,Almacenes seleccionados
+Single,Un almacén
+Selected,Varios almacenes
+All,Todos
+Show out-of-stock products,Mostrar productos sin stock
+Opening hours,Horario de atención
+Delivery methods,Formas de entrega
+Requested warehouses,Almacenes solicitados
+Perla Catalog Warehouse,Almacén del catálogo
+Package UOM for reports,Unidad de bulto para reportes
+Select a cash account for this sales receipt.,Selecciona una cuenta de caja para este cobro de venta.
+Select an enabled cash payment method.,Selecciona una forma de pago en efectivo habilitada.
+No permission to read this report,No tienes permiso para consultar este reporte
+Too many records. Select a shorter period.,Demasiados registros. Selecciona un período más corto.
+Invalid warehouse selection,Selección de almacenes no válida
+Some products are unavailable. Review the invoice items.,Algunos productos no están disponibles. Revisa los artículos de la factura.
+Account currency mismatch. Review the ledger.,La moneda de la cuenta no coincide. Revisa el libro contable.
+Invalid report,Reporte no válido
+Invalid page,Página no válida
+Quotation approved. Review the email delivery status.,Cotización aprobada. Revise el estado del correo.
+Only approved quotations can be emailed.,Solo se pueden enviar cotizaciones aprobadas.
+This quotation has no automatic delivery record.,Esta cotización no tiene un registro de envío automático.
+Review the existing notification rules before retrying.,Revise las reglas de notificación existentes antes de reintentar.
+Enter one valid customer email address.,Introduzca un solo correo válido del cliente.
+The customer email changed. Review the quotation again.,El correo del cliente cambió. Revise nuevamente la cotización.

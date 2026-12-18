@@ -1,0 +1,21 @@
+/* Inherit Grupo Perla fonts and palette. Monetary value is the primary figure. */
+.gp-inventory-report{display:none}
+html.perla-ui .gp-inventory-report{display:block;padding:16px;color:var(--text-color)}
+html.perla-ui .gp-inventory-host:has(> .gp-inventory-report):not(.gp-inventory-show-native)>:not(.gp-inventory-report){display:none!important}
+.gp-inventory-report h2{font-size:24px;margin:0 0 18px}.gp-inventory-report h3{font-size:18px;margin:24px 0 10px}
+.gp-inventory-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.gp-inventory-report button,.gp-inventory-report select,.gp-inventory-report input,.gp-inventory-detail button{font:inherit;color:inherit;border:1px solid var(--border-color);border-radius:10px;background:var(--card-bg);padding:10px;min-height:44px;cursor:pointer;max-width:100%}
+.gp-inventory-report [hidden]{display:none!important}.gp-inventory-report button:disabled{opacity:.55;cursor:wait}
+.gp-inventory-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gp-inventory-report .gp-inventory-card{text-align:left;display:flex;flex-direction:column;gap:8px;padding:18px;background:var(--control-bg);min-width:0}
+.gp-inventory-card>span{font-size:14px;font-weight:600}.gp-inventory-card strong{font-size:clamp(18px,1.6vw,25px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3}
+.gp-inventory-card small,.gp-inventory-movement small,.gp-inventory-detail small{font-size:13px;color:var(--text-muted);display:block}
+.gp-inventory-note{font-size:13px;color:var(--text-muted)}
+.gp-inventory-list{border:1px solid var(--border-color);border-radius:14px;overflow:hidden;background:var(--card-bg)}
+.gp-inventory-report .gp-inventory-movement{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,1fr) 20px;gap:12px;align-items:center;border:0;border-bottom:1px solid var(--border-color);border-radius:0;text-align:left;padding:16px}
+.gp-inventory-movement>span:nth-child(2){text-align:right}.gp-inventory-movement strong{font-size:18px;overflow-wrap:anywhere}.gp-inventory-check{font-size:13px;font-weight:600;color:var(--text-color)}
+.gp-inventory-detail{width:calc(100% - 24px);max-width:880px;max-height:85dvh;overflow:auto;border:1px solid var(--border-color);border-radius:16px;padding:20px;background:var(--card-bg);color:var(--text-color);font:inherit}
+.gp-inventory-detail::backdrop{background:#0006}.gp-inventory-detail-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;border-bottom:1px solid var(--border-color);padding:12px 0;overflow-wrap:anywhere}
+.gp-inventory-detail-row>div:nth-child(2){text-align:right}
+.gp-inventory-report button:focus-visible,.gp-inventory-detail button:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+@media(max-width:1023.98px){.gp-inventory-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}html.perla-ui .gp-inventory-report{padding:10px}.gp-inventory-report .gp-inventory-card{padding:12px}.gp-inventory-card strong{font-size:19px}.gp-inventory-controls select[multiple]{width:100%}.gp-inventory-movement strong{font-size:16px}.gp-inventory-detail-row{grid-template-columns:1fr 1fr}.gp-inventory-detail-row>button{grid-column:1/-1}}
